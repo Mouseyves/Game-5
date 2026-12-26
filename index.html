@@ -1,0 +1,54 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Super Runner — Let the sperm race</title>
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+  <div id="game-wrapper">
+    <canvas id="gameCanvas" width="900" height="480"></canvas>
+
+    <!-- HUD -->
+    <div id="hud" class="hidden">
+      <div class="hud-left">
+        <div class="stat">STAGE <span id="stageDisplay">1</span></div>
+        <div class="stat">SCORE <span id="scoreDisplay">0</span></div>
+        <div class="stat">ORBS <span id="coinDisplay">0</span></div>
+      </div>
+      <div class="hud-center">
+        <div id="powerupBarContainer" class="hidden">
+          <div id="powerupLabel">GIANT</div>
+          <div id="powerupTrack">
+            <div id="powerupFill"></div>
+          </div>
+        </div>
+      </div>
+      <div class="hud-right">
+        <button id="muteBtn" title="Toggle Sound">🔊</button>
+      </div>
+    </div>
+
+    <!-- Start Screen -->
+    <div id="startOverlay" class="overlay">
+      <h1 class="title">SUPER RUNNER</h1>
+      <p class="subtitle">Let the sperm race.</p>
+      <div class="controls-hint">
+        <span><b>SPACE / UP / W</b> — Swim Jump (Double Jump)</span>
+        <span><b>?</b> — Mystery Blocks for Giant, Tiny &amp; Ghost Star</span>
+      </div>
+      <button id="startBtn" class="btn">START RACE</button>
+    </div>
+
+    <!-- Game Over Screen -->
+    <div id="gameOverOverlay" class="overlay hidden">
+      <h1 class="title">RACE OVER</h1>
+      <p class="subtitle" id="finalStats">Score: 0 | Orbs: 0</p>
+      <button id="restartBtn" class="btn">RACE AGAIN</button>
+    </div>
+  </div>
+
+  <script src="game.js"></script>
+</body>
+</html>
